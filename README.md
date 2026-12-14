@@ -89,9 +89,9 @@ Reference answer: *تقوم النباتات بعملية البناء الضو�
 
 | Student answer | Type | TF-IDF | Embeddings |
 |---|---|---|---|
-| النباتات تستخدم البناء الضوئي لصنع غذائها من ضوء الشمس. | Paraphrase | 4.4 | [fill in] |
-| النباتات تحتاج إلى الماء والضوء. | Partly correct | 0.4 | [fill in] |
-| الرياضة مهمة لصحة الإنسان. | Unrelated | 0.0 | [fill in] |
+| النباتات تستخدم البناء الضوئي لصنع غذائها من ضوء الشمس. | Paraphrase | 4.4 | 9.8 |
+| النباتات تحتاج إلى الماء والضوء. | Partly correct | 0.4 | 7.2 |
+| الرياضة مهمة لصحة الإنسان. | Unrelated | 0.0 | 0.1 |
 
 TF-IDF compares exact words, so it under-scores a correct answer written in different words. Embeddings compare meaning, so they are used for the final grading.
 
