@@ -86,12 +86,13 @@ Reference + Student answer --> Arabic normalization --> Tokenization
 
 ### Answer evaluation: TF-IDF vs embeddings
 Reference answer: *تقوم النباتات بعملية البناء الضوئي لصنع غذائها باستخدام ضوء الشمس.*
+(English: *Plants carry out photosynthesis to make their food using sunlight.*)
 
-| Student answer | Type | TF-IDF | Embeddings |
-|---|---|---|---|
-| النباتات تستخدم البناء الضوئي لصنع غذائها من ضوء الشمس. | Paraphrase | 4.4 | 9.8 |
-| النباتات تحتاج إلى الماء والضوء. | Partly correct | 0.4 | 7.2 |
-| الرياضة مهمة لصحة الإنسان. | Unrelated | 0.0 | 0.1 |
+| Student answer | English meaning | Type | TF-IDF | Embeddings |
+|---|---|---|---|---|
+| النباتات تستخدم البناء الضوئي لصنع غذائها من ضوء الشمس. | Plants use photosynthesis to make their food from sunlight. | Paraphrase | 4.4 | 9.8 |
+| النباتات تحتاج إلى الماء والضوء. | Plants need water and light. | Partly correct | 0.4 | 7.2 |
+| الرياضة مهمة لصحة الإنسان. | Exercise is important for human health. | Unrelated | 0.0 | 0.1 |
 
 TF-IDF compares exact words, so it under-scores a correct answer written in different words. Embeddings compare meaning, so they are used for the final grading.
 
