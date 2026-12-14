@@ -1,0 +1,10 @@
+flask
+tensorflow==2.20.0
+torch
+transformers
+sentencepiece
+sacremoses
+sentence-transformers
+numpy
+pillow
+keras==3.13.2
