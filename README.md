@@ -35,12 +35,12 @@ This project simulates an Arabic EdTech tool. A single web application provides 
 It brings together ANN (dense layers), CNN (ResNet50), RNN/LSTM (caption decoder), Computer Vision and NLP.
 
 ## 2. Demo
+
 | Image captioning | Answer evaluation |
 |---|---|
-| ![Captioning](screenshots/caption1.png) | ![Grading](screenshots/grading1.png) |
+| <img src="screenshots/caption1.png" width="400"><br><img src="screenshots/caption2.png" width="400"> | <img src="screenshots/grading1.png" width="400"><br><img src="screenshots/grading2.png" width="400"> |
 
-*More screenshots are in the [`screenshots/`](screenshots/) folder.*
-
+*More screenshots are available in the [`screenshots/`](screenshots/) folder.*
 ## 3. How it works
 
 ### Module 1: Arabic image captioning
